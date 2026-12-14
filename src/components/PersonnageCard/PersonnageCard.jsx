@@ -1,4 +1,4 @@
-//import './PersonnageCard.css';
+import './PersonnageCard.css';
 import { Link } from 'react-router';
 
 function PersonnageCard({ id, name, image, status, species }) {

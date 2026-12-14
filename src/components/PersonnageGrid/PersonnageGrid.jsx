@@ -1,4 +1,4 @@
-//import './PersonnageGrid.css';
+import './PersonnageGrid.css';
 
 function PersonnageGrid({ children }) {
 
