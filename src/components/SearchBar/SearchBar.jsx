@@ -2,7 +2,7 @@ import './SearchBar.css';
 
 function SearchBar({ recherche, onRechercheChange, status, onStatusChange }) {
     return(
-        <div>
+        <div className="search-bar">
             <label htmlFor="recherche">Rechercher un personnage</label>
             <input
                 id="recherche"
