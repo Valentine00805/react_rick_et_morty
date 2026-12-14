@@ -1,0 +1,27 @@
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-bottom: 28px;
+}
+
+.search-bar label {
+  font-weight: 600;
+  color: var(--texte-doux);
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 10px 14px;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  background: var(--fond-carte);
+  color: var(--texte);
+  font: inherit;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 220px;
+}

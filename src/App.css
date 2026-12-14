@@ -1,104 +1,19 @@
-.header {
-  padding: 24px;
-  background: #0b3c42;
-  color: white;
-  text-align: center;
-}
-
-.header h1 {
-  color: white;
-}
-
-.header p {
-  margin: 0;
-  opacity: 0.8;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-/* Séquence 2 : bouton favori */
-.card {
-  position: relative;
-}
-
-.card-dep {
-  padding-right: 64px;
-}
-
-.fav {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 40px;
-  height: 40px;
-  border: none;
-  border-radius: 50%;
-  background: white;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
-  color: #9aa7a9;
-  font-size: 22px;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.fav-on {
-  color: #c98a00;
-}
-
-/* 4 colonnes : le code au-dessus du nom du département */
-.grid .card-dep {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-}
-
-.grid .badge {
-  font-size: 13px;
-}
-
-
-.filter {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 24px;
-  font-weight: 600;
-  color: #0b3c42;
-}
-
-.filter select {
-  padding: 8px 12px;
-  border: 1px solid #c9d5d7;
-  border-radius: 8px;
-  background: white;
-  font: inherit;
-  font-weight: 400;
-}
-
-.filter-error {
-  color: #a63d32;
-  font-weight: 400;
-}
-
+/* Chargement */
 .loader {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 14px;
   padding: 80px 0;
-  color: #5f6b6d;
+  color: var(--texte-doux);
   font-size: 18px;
 }
 
 .spinner {
   width: 28px;
   height: 28px;
-  border: 3px solid #c9d5d7;
-  border-top-color: #149eca;
+  border: 3px solid var(--bordure);
+  border-top-color: var(--accent);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -109,20 +24,75 @@
   }
 }
 
+/* Erreur */
 .error {
   padding: 20px 24px;
-  border-left: 4px solid #a63d32;
+  border-left: 4px solid var(--erreur);
   border-radius: 8px;
-  background: #fbefed;
-  color: #6e2820;
+  background: #2a1a1f;
+  color: #ffd0d0;
 }
 
 .error p {
   margin: 6px 0 0;
 }
 
-.empty {
-  padding: 40px 0;
-  color: #5f6b6d;
-  text-align: center;
+/* Fiche d'un personnage */
+.retour {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.retour:hover {
+  text-decoration: underline;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 8px 32px;
+  align-items: start;
+  padding: 24px;
+  border: 1px solid var(--bordure);
+  border-radius: 16px;
+  background: var(--fond-carte);
+}
+
+.detail img {
+  grid-row: 1 / span 2;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.detail h1 {
+  margin: 0;
+  color: var(--accent);
+}
+
+.detail-infos {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 24px;
+  margin: 0;
+}
+
+.detail-infos dt {
+  color: var(--texte-doux);
+}
+
+.detail-infos dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+
+  .detail img {
+    grid-row: auto;
+  }
 }

@@ -1,0 +1,33 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 32px;
+  background: var(--fond-nav);
+  border-bottom: 2px solid var(--accent);
+}
+
+.navbar-titre {
+  margin-right: auto;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.navbar a {
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  color: var(--texte-doux);
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: var(--texte);
+}
+
+/* NavLink ajoute automatiquement la classe « active » sur la page courante */
+.navbar a.active {
+  border-bottom-color: var(--accent);
+  color: var(--texte);
+  font-weight: 600;
+}
